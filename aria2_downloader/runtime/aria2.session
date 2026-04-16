@@ -1,0 +1,9 @@
+http://updates-http.cdn-apple.com/2019WinterFCS/fullrestores/041-39257/32129B6C-292C-11E9-9E72-4511412B0A59/iPhone_4.7_12.1.4_16D57_Restore.ipsw	
+ gid=1671931cc685d141
+ dir=E:/lfz/code/Downloader/downloads
+ out=iPhone_4.7_12.1.4_16D57_Restore.ipsw
+ split=5
+ continue=true
+ auto-file-renaming=true
+ max-connection-per-server=16
+ min-split-size=20971520

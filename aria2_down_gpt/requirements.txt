@@ -1,0 +1,6 @@
+# No third-party Python package is required.
+# The app uses tkinter and urllib from Python's standard library.
+#
+# Runtime dependency:
+# - aria2c must be placed in vendor/aria2.
+# - The app intentionally does not use aria2 from system PATH.

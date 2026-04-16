@@ -1,0 +1,95 @@
+# aria2_downloader 默认配置
+
+# 下载设置
+download:
+  # 默认下载目录
+  directory: "~/Downloads"
+  # 最大并发任务数
+  max_concurrent_downloads: 5
+  # 每个任务的最大连接数
+  max_connection_per_server: 16
+  # 最小分片大小 (MB)
+  min_split_size: 20
+  # 分片数量
+  split: 5
+  # 继续下载已存在的文件
+  continue: true
+  # 总是尝试恢复下载
+  always_resume: true
+
+# 网络设置
+network:
+  # 下载速度限制 (KB/s, 0 表示无限制)
+  max_download_limit: 0
+  # 上传速度限制 (KB/s, 0 表示无限制)
+  max_upload_limit: 0
+  # 超时时间 (秒)
+  timeout: 60
+  # 重试次数
+  retry_count: 5
+  # 代理设置
+  proxy:
+    enabled: false
+    type: "http"  # http, https, socks5
+    host: "127.0.0.1"
+    port: 8080
+    username: ""
+    password: ""
+
+# 界面设置
+ui:
+  # 主题: light, dark, system
+  theme: "system"
+  # 语言
+  language: "zh_CN"
+  # 字体大小
+  font_size: 12
+  # 显示速度单位: auto, KB/s, MB/s
+  speed_unit: "auto"
+  # 自动隐藏已完成任务 (分钟, 0 表示不隐藏)
+  auto_hide_completed: 0
+  # 启动时最小化到系统托盘
+  start_minimized: false
+  # 关闭窗口时最小化到系统托盘
+  close_to_tray: false
+
+# 通知设置
+notifications:
+  # 下载完成时显示通知
+  download_complete: true
+  # 下载失败时显示通知
+  download_failed: true
+  # 所有任务完成时显示通知
+  all_tasks_complete: true
+  # 播放声音
+  play_sound: false
+  # 声音文件路径
+  sound_file: ""
+
+# 高级设置
+advanced:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  log_level: "INFO"
+  # 日志文件路径
+  log_file: "~/.config/aria2_downloader/aria2_downloader.log"
+  # 自动保存配置间隔 (秒)
+  auto_save_interval: 30
+  # 自动检查更新
+  auto_check_update: true
+  # 启用 aria2c RPC 服务器
+  enable_rpc_server: true
+  # RPC 服务器端口
+  rpc_port: 6800
+  # RPC 服务器密钥
+  rpc_secret: ""
+  # 启用 WebSocket 通知
+  enable_websocket: true
+
+# 任务历史
+history:
+  # 保存任务历史
+  save_history: true
+  # 最大历史记录数
+  max_history_items: 1000
+  # 自动清理已完成任务 (天)
+  auto_cleanup_days: 30

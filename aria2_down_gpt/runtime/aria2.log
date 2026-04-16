@@ -1,0 +1,9 @@
+2026-04-16 00:48:07.464541 [WARN] [DownloadEngineFactory.cc:198] Neither --rpc-secret nor a combination of --rpc-user and --rpc-passwd is set. This is insecure. It is extremely recommended to specify --rpc-secret with the adequate secrecy or now deprecated --rpc-user and --rpc-passwd.
+2026-04-16 00:48:37.505895 [ERROR] [SaveSessionCommand.cc:85] Failed to serialize session to 'E:\lfz\code\Downloader\aria2_down_gpt\runtime\aria2.session'.
+2026-04-16 00:50:15.760349 [ERROR] [DHTSetup.cc:106] Exception caught while loading DHT routing table from C:/Users/27615/.cache/aria2/dht.dat
+Exception: [DHTRoutingTableDeserializer.cc:82] errorCode=1 Failed to load DHT routing table from C:/Users/27615/.cache/aria2/dht.dat
+2026-04-16 00:50:15.760349 [ERROR] [DHTSetup.cc:106] Exception caught while loading DHT routing table from C:/Users/27615/.cache/aria2/dht6.dat
+Exception: [DHTRoutingTableDeserializer.cc:82] errorCode=1 Failed to load DHT routing table from C:/Users/27615/.cache/aria2/dht6.dat
+2026-04-16 00:50:30.343174 [WARN] [DownloadEngineFactory.cc:198] Neither --rpc-secret nor a combination of --rpc-user and --rpc-passwd is set. This is insecure. It is extremely recommended to specify --rpc-secret with the adequate secrecy or now deprecated --rpc-user and --rpc-passwd.
+2026-04-16 00:51:56.030605 [WARN] [DownloadEngineFactory.cc:198] Neither --rpc-secret nor a combination of --rpc-user and --rpc-passwd is set. This is insecure. It is extremely recommended to specify --rpc-secret with the adequate secrecy or now deprecated --rpc-user and --rpc-passwd.
+2026-04-16 00:52:51.597860 [WARN] [DownloadEngineFactory.cc:198] Neither --rpc-secret nor a combination of --rpc-user and --rpc-passwd is set. This is insecure. It is extremely recommended to specify --rpc-secret with the adequate secrecy or now deprecated --rpc-user and --rpc-passwd.
